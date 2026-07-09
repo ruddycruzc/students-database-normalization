@@ -52,6 +52,8 @@ Database normalization project developed during the **Full Stack Java Bootcamp**
 | Visual Studio Code | Development environment |
 
 ---
+</div>
+
 
 # Summary
 
@@ -70,7 +72,7 @@ Database normalization project developed during the **Full Stack Java Bootcamp**
 
 # Overview
 
-### 🇬🇧 English
+#### 🇬🇧 English
 
 This project focuses on analysing and normalizing a denormalized database provided during the Full Stack Java Bootcamp.
 
@@ -78,7 +80,7 @@ The objective is to transform the original dataset into a relational database mo
 
 The project also includes the Entity Relationship Diagram (Chen) and the Crow's Foot Database Schema representing the final database structure.
 
-### 🇪🇸 Español
+#### 🇪🇸 Español
 
 Este proyecto se centra en analizar y normalizar una base de datos no normalizada proporcionada durante el Bootcamp Full Stack Java.
 
@@ -130,7 +132,7 @@ _Work in progress._
 ---
 # Original Dataset Analysis
 
-### 🇬🇧 English
+#### 🇬🇧 English
 
 Before starting the normalization process, the original dataset was analysed to identify its structure and detect potential design issues.
 
@@ -143,7 +145,7 @@ Before starting the normalization process, the original dataset was analysed to 
 
 ---
 
-### 🇪🇸 Español
+#### 🇪🇸 Español
 
 Antes de comenzar el proceso de normalización, se analizó el conjunto de datos original para identificar su estructura y detectar posibles problemas de diseño.
 
@@ -162,13 +164,13 @@ Antes de comenzar el proceso de normalización, se analizó el conjunto de datos
 
 # Normalization Process
 
-# First Normal Form (1NF)
+## First Normal Form (1NF)
 
-### 🇬🇧 English
+#### 🇬🇧 English
 
 The repeating groups were removed by converting the multiple course columns into a single `course` column. Each student now appears once for every enrolled course, ensuring that every field contains only atomic values.
 
-### 🇪🇸 Español
+#### 🇪🇸 Español
 
 Se eliminaron los grupos repetitivos transformando las múltiples columnas de cursos en una única columna `course`. Ahora cada estudiante aparece una vez por cada curso en el que está matriculado, garantizando que todos los atributos contengan valores atómicos.
 
@@ -183,7 +185,7 @@ Se eliminaron los grupos repetitivos transformando las múltiples columnas de cu
 
 ---
 
-## First Normal Form Result
+### First Normal Form Screenshot
 
 ![First Normal Form](./screenshots/first-normal-form.png)
 
@@ -196,6 +198,47 @@ Se eliminaron los grupos repetitivos transformando las múltiples columnas de cu
 - Each student now has one record per course.
 
 ---
+### Second Normal Form (2NF)
+
+#### 🇬🇧 English
+
+The dataset was divided into independent entities to remove duplicated information and establish clear relationships between them.
+
+Primary keys were assigned to uniquely identify each entity, while foreign keys were introduced to maintain referential integrity between related tables.
+
+#### 🇪🇸 Español
+
+El conjunto de datos se dividió en entidades independientes para eliminar la información duplicada y establecer relaciones claras entre ellas.
+
+Se asignaron claves primarias para identificar de forma única cada entidad y se introdujeron claves foráneas para mantener la integridad referencial entre las tablas relacionadas.
+
+---
+
+>### Changes applied
+>
+>- Created the `students` table.
+>- Created the `classrooms` table.
+>- Created the `courses` table.
+>- Created the `student_courses` junction table.
+>- Assigned Primary Keys (PK) to every entity.
+>- Added Foreign Keys (FK) to define relationships.
+>- Eliminated duplicated information.
+
+---
+
+#### Second Normal Form Result
+
+![Second Normal Form](screenshots/second-normal-form.png)
+
+---
+### Key Relationships
+
+| Table | Primary Key | Foreign Keys |
+|--------|-------------|--------------|
+| `students` | `student_id` | `classroom_id` |
+| `classrooms` | `classroom_id` | — |
+| `courses` | `course_id` | — |
+| `student_courses` | `student_id`, `course_id` | `student_id`, `course_id` |
 
 # Entity Relationship Diagram (Chen)
 
