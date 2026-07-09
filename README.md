@@ -23,7 +23,7 @@ Database normalization project developed during the **Full Stack Java Bootcamp**
 
 ---
 
-# Project Information
+## Project Information
 
 | Property | Value |
 |-----------|-------|
@@ -38,7 +38,7 @@ Database normalization project developed during the **Full Stack Java Bootcamp**
 
 ---
 
-# Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |------------|---------|
@@ -55,7 +55,7 @@ Database normalization project developed during the **Full Stack Java Bootcamp**
 </div>
 
 
-# Summary
+## Summary
 
 - [Overview](#overview)
 - [Objectives](#objectives)
@@ -70,7 +70,7 @@ Database normalization project developed during the **Full Stack Java Bootcamp**
 
 ---
 
-# Overview
+## Overview
 
 #### 🇬🇧 English
 
@@ -90,7 +90,7 @@ El proyecto también incluye el Diagrama Entidad-Relación de Chen y el esquema 
 
 ---
 
-# Objectives
+## Objectives
 
 | ID | Description | Status |
 |----|-------------|:------:|
@@ -104,7 +104,7 @@ El proyecto también incluye el Diagrama Entidad-Relación de Chen y el esquema 
 
 ---
 
-# Project Structure
+## Project Structure
 
 ```text
 students-classrooms-courses-normalization
@@ -125,12 +125,12 @@ students-classrooms-courses-normalization
 
 ---
 
-# Getting Started
+## Getting Started
 
 _Work in progress._
 
 ---
-# Original Dataset Analysis
+## Original Dataset Analysis
 
 #### 🇬🇧 English
 
@@ -162,9 +162,9 @@ Antes de comenzar el proceso de normalización, se analizó el conjunto de datos
 
 ![Original Dataset](./screenshots/original-database.png)
 
-# Normalization Process
+## Normalization Process
 
-## First Normal Form (1NF)
+### First Normal Form (1NF)
 
 #### 🇬🇧 English
 
@@ -214,6 +214,7 @@ Se asignaron claves primarias para identificar de forma única cada entidad y se
 
 ---
 
+
 >### Changes applied
 >
 >- Created the `students` table.
@@ -228,7 +229,7 @@ Se asignaron claves primarias para identificar de forma única cada entidad y se
 
 #### Second Normal Form Result
 
-![Second Normal Form](screenshots/second-normal-form.png)
+![Second Normal Form](./screenshots/second-normal-form.png)
 
 ---
 ### Key Relationships
@@ -240,25 +241,61 @@ Se asignaron claves primarias para identificar de forma única cada entidad y se
 | `courses` | `course_id` | — |
 | `student_courses` | `student_id`, `course_id` | `student_id`, `course_id` |
 
-# Entity Relationship Diagram (Chen)
+
+---
+
+### Third Normal Form (3NF)
+
+#### 🇬🇧 English
+
+At this stage, no additional tables were required.
+
+After reviewing the database, every non-key attribute depends only on its table's primary key. Since no transitive dependencies were found, the relational model already satisfies the Third Normal Form (3NF).
+
+---
+
+#### 🇪🇸 Español
+
+En este punto no fue necesario que creara nuevas tablas.
+
+Al revisar el modelo se comprobó que todos los atributos dependen únicamente de la clave primaria de su propia tabla. Como no existen dependencias transitivas, el modelo relacional ya cumple la Tercera Forma Normal (3FN).
+
+---
+
+>#### 🇬🇧 English
+>### Why wasn't anything changed?
+>
+>Instead of continuing to split the database into more tables, the model was analysed to verify whether it was really necessary.
+>
+>In this case, every entity already stores only its own information, so creating additional tables would only make the database more complex without providing any real benefit.
+
+---
+
+>### ¿Por qué no se hicieron más cambios?
+>En lugar de seguir dividiendo la base de datos, analicé si realmente era necesario hacerlo.
+>
+>En este caso, cada entidad ya almacena únicamente su propia información, por lo que crear más tablas solo habría complicado el modelo sin aportar ninguna mejora.
+
+
+## Entity Relationship Diagram (Chen)
 
 _Work in progress._
 
 ---
 
-# Crow's Foot Diagram
+## Crow's Foot Diagram
 
 _Work in progress._
 
 ---
 
-# Project Evidence
+## Project Evidence
 
 _Work in progress._
 
 ---
 
-# Learning Outcomes
+## Learning Outcomes
 
 ### 🇬🇧 English
 
@@ -280,6 +317,6 @@ _Work in progress._
 
 ---
 
-# Developer's Note
+## Developer's Note
 
 _Work in progress._
