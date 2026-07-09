@@ -1,27 +1,211 @@
-# Students • Classrooms • Courses
+<div align="center">
 
-## Project Overview
+# Students • Classrooms • Courses Database Normalization
 
-## Objectives
+Database normalization project developed during the **Full Stack Java Bootcamp**.
 
-## Requirements
+<br>
 
-## Project Structure
+![Status](https://img.shields.io/badge/Status-In%20Progress-yellow?style=for-the-badge)
+![Database](https://img.shields.io/badge/Database-Relational-blue?style=for-the-badge)
+![Normalization](https://img.shields.io/badge/Normalization-3NF-success?style=for-the-badge)
 
-## Normalization Process
+<br><br>
 
-### Original Table
 
-### First Normal Form (1NF)
+[![Core Technologies](https://skillicons.dev/icons?i=git,github,vscode)](https://skillicons.dev)
 
-### Second Normal Form (2NF)
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Google_Sheets_logo_%282014-2020%29.svg" width="30" alt="Google Sheets">
+<img src="https://raw.githubusercontent.com/jgraph/drawio/master/src/main/webapp/images/drawlogo.svg" width="40" alt="diagrams.net">
+<img src="https://cdn.simpleicons.org/mermaid/FF3670" width="40" alt="Mermaid">
 
-### Third Normal Form (3NF)
+<br>
 
-## Entity Relationship Diagram (Chen)
+---
 
-## Database Schema (Crow's Foot)
+# Project Information
 
-## Technologies
+| Property | Value |
+|-----------|-------|
+| **Project** | Students • Classrooms • Courses Database Normalization |
+| **Version** | 1.0.0 |
+| **Status** | 🚧 In Progress |
+| **Bootcamp** | Full Stack Java |
+| **Repository Type** | Academic Project |
+| **Database Model** | Relational Database |
+| **Normalization Level** | Third Normal Form (3NF) |
+| **Maintainer** | Ruddy P. Cruz Campoverde |
 
-## Author
+---
+
+# Tech Stack
+
+| Technology | Purpose |
+|------------|---------|
+| Database Normalization | Database design methodology |
+| diagrams.net | Chen and Crow's Foot diagrams |
+| Mermaid | Diagram documentation |
+| Microsoft Excel / Google Sheets | Data normalization process |
+| Markdown | Technical documentation |
+| Git | Version control |
+| GitHub | Source code hosting |
+| Visual Studio Code | Development environment |
+
+---
+
+# Summary
+
+- [Overview](#overview)
+- [Objectives](#objectives)
+- [Project Structure](#project-structure)
+- [Getting Started](#getting-started)
+- [Normalization Process](#normalization-process)
+- [Entity Relationship Diagram (Chen)](#entity-relationship-diagram-chen)
+- [Crow's Foot Diagram](#crows-foot-diagram)
+- [Project Evidence](#project-evidence)
+- [Learning Outcomes](#learning-outcomes)
+- [Developer's Note](#developers-note)
+
+---
+
+# Overview
+
+### 🇬🇧 English
+
+This project focuses on analysing and normalizing a denormalized database provided during the Full Stack Java Bootcamp.
+
+The objective is to transform the original dataset into a relational database model that complies with the First, Second and Third Normal Forms (1NF, 2NF and 3NF), reducing redundancy and improving data integrity.
+
+The project also includes the Entity Relationship Diagram (Chen) and the Crow's Foot Database Schema representing the final database structure.
+
+### 🇪🇸 Español
+
+Este proyecto se centra en analizar y normalizar una base de datos no normalizada proporcionada durante el Bootcamp Full Stack Java.
+
+El objetivo es transformar el conjunto de datos original en un modelo relacional que cumpla con la Primera, Segunda y Tercera Forma Normal (1FN, 2FN y 3FN), reduciendo la redundancia y mejorando la integridad de los datos.
+
+El proyecto también incluye el Diagrama Entidad-Relación de Chen y el esquema de base de datos mediante Patas de Gallo que representan la estructura final de la base de datos.
+
+---
+
+# Objectives
+
+| ID | Description | Status |
+|----|-------------|:------:|
+| OBJ-01 | Analyse the original dataset | ⏳ |
+| OBJ-02 | Apply First Normal Form (1NF) | ⏳ |
+| OBJ-03 | Apply Second Normal Form (2NF) | ⏳ |
+| OBJ-04 | Apply Third Normal Form (3NF) | ⏳ |
+| OBJ-05 | Create Chen Entity Relationship Diagram | ⏳ |
+| OBJ-06 | Create Crow's Foot Database Schema | ⏳ |
+| OBJ-07 | Complete project documentation | ⏳ |
+
+---
+
+# Project Structure
+
+```text
+students-classrooms-courses-normalization
+│
+├── database
+│   └── briefing.md
+│
+├── diagrams
+│
+├── normalization
+│
+├── screenshots
+│
+├── README.md
+│
+└── .gitignore
+```
+
+---
+
+# Getting Started
+
+_Work in progress._
+
+---
+# Original Dataset Analysis
+
+### 🇬🇧 English
+
+Before starting the normalization process, the original dataset was analysed to identify its structure and detect potential design issues.
+
+**Main observations:**
+
+- Student information is mixed with classroom and course data.
+- Programming courses are stored in multiple columns (`course1`, `course2`, `course3`).
+- Classroom information is repeated for every student assigned to the same classroom.
+- The dataset requires normalization to reduce redundancy and improve data organization.
+
+---
+
+### 🇪🇸 Español
+
+Antes de comenzar el proceso de normalización, se analizó el conjunto de datos original para identificar su estructura y detectar posibles problemas de diseño.
+
+**Principales observaciones:**
+
+- La información de los estudiantes está mezclada con la de las aulas y los cursos.
+- Los cursos de programación se almacenan en varias columnas (`course1`, `course2` y `course3`).
+- La información del aula se repite para cada estudiante asignado a la misma aula.
+- El conjunto de datos necesita normalizarse para reducir la redundancia y mejorar la organización de la información.
+
+---
+
+## Original Dataset
+
+![Original Dataset](./screenshots/original-database.png)
+
+# Normalization Process
+
+_Work in progress._
+
+---
+
+# Entity Relationship Diagram (Chen)
+
+_Work in progress._
+
+---
+
+# Crow's Foot Diagram
+
+_Work in progress._
+
+---
+
+# Project Evidence
+
+_Work in progress._
+
+---
+
+# Learning Outcomes
+
+### 🇬🇧 English
+
+- Understand the database normalization process.
+- Identify functional dependencies.
+- Transform a denormalized dataset into a relational database.
+- Design Entity Relationship diagrams.
+- Create Crow's Foot database schemas.
+- Improve database integrity through normalization.
+
+### 🇪🇸 Español
+
+- Comprender el proceso de normalización de bases de datos.
+- Identificar dependencias funcionales.
+- Transformar un conjunto de datos no normalizado en una base de datos relacional.
+- Diseñar diagramas Entidad-Relación.
+- Crear esquemas de base de datos mediante Patas de Gallo.
+- Mejorar la integridad de los datos mediante la normalización.
+
+---
+
+# Developer's Note
+
+_Work in progress._
