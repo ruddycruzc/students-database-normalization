@@ -162,7 +162,38 @@ Antes de comenzar el proceso de normalización, se analizó el conjunto de datos
 
 # Normalization Process
 
-_Work in progress._
+# First Normal Form (1NF)
+
+### 🇬🇧 English
+
+The repeating groups were removed by converting the multiple course columns into a single `course` column. Each student now appears once for every enrolled course, ensuring that every field contains only atomic values.
+
+### 🇪🇸 Español
+
+Se eliminaron los grupos repetitivos transformando las múltiples columnas de cursos en una única columna `course`. Ahora cada estudiante aparece una vez por cada curso en el que está matriculado, garantizando que todos los atributos contengan valores atómicos.
+
+---
+
+### Changes applied
+
+- Removed `course1`, `course2` and `course3`.
+- Created a single `course` column.
+- Each student is represented by one row per course.
+- The table now satisfies the First Normal Form (1NF).
+
+---
+
+## First Normal Form Result
+
+![First Normal Form](./screenshots/first-normal-form.png)
+
+---
+
+### Changes applied
+
+- Removed the repeating columns `course1`, `course2` and `course3`.
+- Created a single `course` column.
+- Each student now has one record per course.
 
 ---
 
