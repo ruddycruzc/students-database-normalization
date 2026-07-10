@@ -72,7 +72,7 @@ Database normalization project developed during the **Full Stack Java Bootcamp**
 
 ## Overview
 
-#### 🇬🇧 English
+##### 🇬🇧 English
 
 This project focuses on analysing and normalizing a denormalized database provided during the Full Stack Java Bootcamp.
 
@@ -80,7 +80,7 @@ The objective is to transform the original dataset into a relational database mo
 
 The project also includes the Entity Relationship Diagram (Chen) and the Crow's Foot Database Schema representing the final database structure.
 
-#### 🇪🇸 Español
+##### 🇪🇸 Español
 
 Este proyecto se centra en analizar y normalizar una base de datos no normalizada proporcionada durante el Bootcamp Full Stack Java.
 
@@ -94,12 +94,12 @@ El proyecto también incluye el Diagrama Entidad-Relación de Chen y el esquema 
 
 | ID | Description | Status |
 |----|-------------|:------:|
-| OBJ-01 | Analyse the original dataset | ⏳ |
-| OBJ-02 | Apply First Normal Form (1NF) | ⏳ |
-| OBJ-03 | Apply Second Normal Form (2NF) | ⏳ |
-| OBJ-04 | Apply Third Normal Form (3NF) | ⏳ |
-| OBJ-05 | Create Chen Entity Relationship Diagram | ⏳ |
-| OBJ-06 | Create Crow's Foot Database Schema | ⏳ |
+| OBJ-01 | Analyse the original dataset | ✓|
+| OBJ-02 | Apply First Normal Form (1NF) | ✓ |
+| OBJ-03 | Apply Second Normal Form (2NF) | ✓ |
+| OBJ-04 | Apply Third Normal Form (3NF) | ✓ |
+| OBJ-05 | Create Chen Entity Relationship Diagram | ✓ |
+| OBJ-06 | Create Crow's Foot Database Schema | ✓ |
 | OBJ-07 | Complete project documentation | ⏳ |
 
 ---
@@ -132,7 +132,7 @@ _Work in progress._
 ---
 ## Original Dataset Analysis
 
-#### 🇬🇧 English
+##### 🇬🇧 English
 
 Before starting the normalization process, the original dataset was analysed to identify its structure and detect potential design issues.
 
@@ -145,7 +145,7 @@ Before starting the normalization process, the original dataset was analysed to 
 
 ---
 
-#### 🇪🇸 Español
+##### 🇪🇸 Español
 
 Antes de comenzar el proceso de normalización, se analizó el conjunto de datos original para identificar su estructura y detectar posibles problemas de diseño.
 
@@ -166,11 +166,11 @@ Antes de comenzar el proceso de normalización, se analizó el conjunto de datos
 
 ### First Normal Form (1NF)
 
-#### 🇬🇧 English
+##### 🇬🇧 English
 
 The repeating groups were removed by converting the multiple course columns into a single `course` column. Each student now appears once for every enrolled course, ensuring that every field contains only atomic values.
 
-#### 🇪🇸 Español
+##### 🇪🇸 Español
 
 Se eliminaron los grupos repetitivos transformando las múltiples columnas de cursos en una única columna `course`. Ahora cada estudiante aparece una vez por cada curso en el que está matriculado, garantizando que todos los atributos contengan valores atómicos.
 
@@ -200,13 +200,13 @@ Se eliminaron los grupos repetitivos transformando las múltiples columnas de cu
 ---
 ### Second Normal Form (2NF)
 
-#### 🇬🇧 English
+##### 🇬🇧 English
 
 The dataset was divided into independent entities to remove duplicated information and establish clear relationships between them.
 
 Primary keys were assigned to uniquely identify each entity, while foreign keys were introduced to maintain referential integrity between related tables.
 
-#### 🇪🇸 Español
+##### 🇪🇸 Español
 
 El conjunto de datos se dividió en entidades independientes para eliminar la información duplicada y establecer relaciones claras entre ellas.
 
@@ -293,7 +293,7 @@ En lugar de mostrar cómo serán las tablas en MySQL, se centra en las entidades
 
 ---
 
-#### 🇬🇧 English
+##### 🇬🇧 English
 
 #### Diagram Elements
 
@@ -306,7 +306,7 @@ En lugar de mostrar cómo serán las tablas en MySQL, se centra en las entidades
 In Chen diagrams, primary keys are simply underlined instead of being labelled as PK.
 
 ---
-
+##### 🇪🇸 Español
 #### Elementos del diagrama
 
 - **Los rectángulos** representan las entidades
@@ -326,7 +326,43 @@ _En los diagramas de Chen, las claves primarias se representan simplemente subra
 
 ## Crow's Foot Diagram
 
-_Work in progress._
+##### 🇬🇧 English
+
+The Crow's Foot diagram represents the logical structure of the database and how it would be implemented in MySQL.
+Unlike the Chen diagram, this model includes primary keys, foreign keys and the relationships between tables.
+
+---
+
+##### 🇪🇸 Español
+
+El diagrama de Patas de Gallo representa la estructura lógica de la base de datos y cómo sería implementada en MySQL.
+A diferencia del diagrama de Chen, este modelo incluye las claves primarias, las claves foráneas y las relaciones entre las tablas.
+
+---
+
+### Diagram Elements
+
+- **PK** identifies the Primary Key of each table
+- **FK** identifies the Foreign Keys used to create relationships
+- **The crow's foot symbol** represents the "many" side of a relationship
+- **The single line** represents the "one" side
+- The junction table (`student_courses`) resolves the many-to-many relationship between students and courses
+
+---
+
+### Elementos del diagrama
+
+- **PK** identifica la Clave Primaria de cada tabla
+- **FK** identifica las Claves Foráneas que relacionan las tablas
+- **La pata de gallo** representa el lado "muchos" de una relación
+- **La línea simple** representa el lado "uno"
+- La tabla intermedia (`student_courses`) resuelve la relación muchos a muchos entre estudiantes y cursos
+
+---
+
+### Crow's Foot Diagram
+
+![Crow's Foot Diagram](./screenshots/crows-foot-diagram.png)
 
 ---
 
@@ -338,7 +374,7 @@ _Work in progress._
 
 ## Learning Outcomes
 
-### 🇬🇧 English
+##### 🇬🇧 English
 
 - Understand the database normalization process.
 - Identify functional dependencies.
@@ -347,7 +383,7 @@ _Work in progress._
 - Create Crow's Foot database schemas.
 - Improve database integrity through normalization.
 
-### 🇪🇸 Español
+##### 🇪🇸 Español
 
 - Comprender el proceso de normalización de bases de datos.
 - Identificar dependencias funcionales.
