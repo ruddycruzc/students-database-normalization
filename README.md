@@ -6,7 +6,7 @@ Database normalization project developed during the **Full Stack Java Bootcamp**
 
 <br>
 
-![Status](https://img.shields.io/badge/Status-In%20Progress-yellow?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-green?style=for-the-badge)
 ![Database](https://img.shields.io/badge/Database-Relational-blue?style=for-the-badge)
 ![Normalization](https://img.shields.io/badge/Normalization-3NF-success?style=for-the-badge)
 
@@ -29,7 +29,7 @@ Database normalization project developed during the **Full Stack Java Bootcamp**
 |-----------|-------|
 | **Project** | Students • Classrooms • Courses Database Normalization |
 | **Version** | 1.0.0 |
-| **Status** | 🚧 In Progress |
+| **Status** | Completed ✓ |
 | **Bootcamp** | Full Stack Java |
 | **Repository Type** | Academic Project |
 | **Database Model** | Relational Database |
@@ -100,36 +100,31 @@ El proyecto también incluye el Diagrama Entidad-Relación de Chen y el esquema 
 | OBJ-04 | Apply Third Normal Form (3NF) | ✓ |
 | OBJ-05 | Create Chen Entity Relationship Diagram | ✓ |
 | OBJ-06 | Create Crow's Foot Database Schema | ✓ |
-| OBJ-07 | Complete project documentation | ⏳ |
+| OBJ-07 | Complete project documentation | ✓ |
 
 ---
 
 ## Project Structure
-
-```text
+```
 students-classrooms-courses-normalization
 │
 ├── database
 │   └── briefing.md
 │
-├── diagrams
-│
-├── normalization
-│
 ├── screenshots
+│   ├── original-database.png
+│   ├── first-normal-form.png
+│   ├── second-normal-form.png
+│   ├── chen-diagram.png
+│   └── crows-foot-diagram.png
 │
 ├── README.md
 │
-└── .gitignore
+└── .gitignore`
+
 ```
-
 ---
 
-## Getting Started
-
-_Work in progress._
-
----
 ## Original Dataset Analysis
 
 ##### 🇬🇧 English
@@ -176,15 +171,6 @@ Se eliminaron los grupos repetitivos transformando las múltiples columnas de cu
 
 ---
 
-### Changes applied
-
-- Removed `course1`, `course2` and `course3`.
-- Created a single `course` column.
-- Each student is represented by one row per course.
-- The table now satisfies the First Normal Form (1NF).
-
----
-
 ### First Normal Form Screenshot
 
 ![First Normal Form](./screenshots/first-normal-form.png)
@@ -215,15 +201,15 @@ Se asignaron claves primarias para identificar de forma única cada entidad y se
 ---
 
 
->### Changes applied
->
->- Created the `students` table.
->- Created the `classrooms` table.
->- Created the `courses` table.
->- Created the `student_courses` junction table.
->- Assigned Primary Keys (PK) to every entity.
->- Added Foreign Keys (FK) to define relationships.
->- Eliminated duplicated information.
+### Changes applied
+
+- Created the `students` table.
+- Created the `classrooms` table.
+- Created the `courses` table.
+- Created the `student_courses` junction table.
+- Assigned Primary Keys (PK) to every entity.
+- Added Foreign Keys (FK) to define relationships.
+- Eliminated duplicated information.
 
 ---
 
@@ -366,12 +352,6 @@ A diferencia del diagrama de Chen, este modelo incluye las claves primarias, las
 
 ---
 
-## Project Evidence
-
-_Work in progress._
-
----
-
 ## Learning Outcomes
 
 ##### 🇬🇧 English
@@ -393,7 +373,18 @@ _Work in progress._
 - Mejorar la integridad de los datos mediante la normalización.
 
 ---
-
 ## Developer's Note
 
-_Work in progress._
+> ##### 🇬🇧 English
+>
+> This project started with a single table full of repeated information and ended with a much cleaner and easier-to-maintain relational model
+>
+> The best part was discovering that, despite the curious name, **Crow's Foot** has nothing to do with a chicken designing databases. It's simply a clever way of representing relationships between tables... it's hard not to imagine a chicken casually walking across the diagram
+
+---
+
+> ##### 🇪🇸 Español
+>
+> Este proyecto comenzó con una única tabla llena de información repetida y terminó convirtiéndose en un modelo relacional mucho más limpio y fácil de mantener
+>
+> Lo mejor de todo fue descubrir que, detrás del curioso nombre de **Patas de Gallo**, no se esconde una gallina diseñando bases de datos, sino una forma muy visual de representar las relaciones entre las tablas. Aun así... cuesta no imaginar un pollo paseándose por el diagrama 
