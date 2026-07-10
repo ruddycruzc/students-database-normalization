@@ -279,8 +279,49 @@ Al revisar el modelo se comprobó que todos los atributos dependen únicamente d
 
 ## Entity Relationship Diagram (Chen)
 
-_Work in progress._
+#### 🇬🇧 English
 
+The Chen diagram represents the database from a conceptual point of view.
+Instead of showing tables as they will exist in MySQL, it focuses on the entities, their attributes and how they are related to each other.
+
+---
+
+#### 🇪🇸 Español
+
+El diagrama de Chen representa la base de datos desde un punto de vista conceptual.
+En lugar de mostrar cómo serán las tablas en MySQL, se centra en las entidades, sus atributos y las relaciones que existen entre ellas.
+
+---
+
+#### 🇬🇧 English
+
+#### Diagram Elements
+
+- **Rectangles** represent the entities
+- **Ovals** represent the attributes of each entity
+- **Diamonds** represent the relationships between entities
+- **Cardinalities (1, N)** indicate how many records can participate in a relationship
+- **Underlined attributes** represent the Primary Key (PK)
+
+In Chen diagrams, primary keys are simply underlined instead of being labelled as PK.
+
+---
+
+#### Elementos del diagrama
+
+- **Los rectángulos** representan las entidades
+- **Los óvalos** representan los atributos de cada entidad
+- **Los rombos** representan las relaciones entre las entidades
+- **Las cardinalidades (1, N)** indican cuántos registros pueden participar en una relación
+- **Los atributos subrayados** representan la Clave Primaria (PK)
+
+_En los diagramas de Chen, las claves primarias se representan simplemente subrayando el atributo, en lugar de escribir "PK" delante de él._
+
+---
+
+### Chen Diagram
+
+![Chen Diagram](./screenshots/chen-diagram.png)
 ---
 
 ## Crow's Foot Diagram
